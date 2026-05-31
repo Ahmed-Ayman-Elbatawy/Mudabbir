@@ -225,7 +225,6 @@ body{
 
 
 .header{
-  grid-area: header;
     padding: 24px;
     background-color:#f6f8fc;
     border: solid 2px #eaeaee;
@@ -237,6 +236,9 @@ body{
 
 }
 
+.mobile{
+  visibility: hidden;
+}
 
 .title{
   display: flex;
@@ -308,7 +310,10 @@ body{
   gap: 10px;
 }
 
-
+.icons{
+  display: flex;
+  gap: 5px;
+}
 .img-wrapper{
   background-color: #f8fbfb;
   border: solid 2px #e7e7e8;
@@ -1052,4 +1057,189 @@ text-align: right;
 
 .card-3-background{
   background-color: #3050BF;
+}
+
+
+@media screen and (max-width: 768px){
+
+  .layout{
+
+  grid-template-columns:1fr;
+
+  grid-template-areas: 
+  "main";
+
+}
+
+.main{
+  padding: 16px;
+}
+
+.sidebar{
+  display: none;
+}
+
+
+.header{
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-areas: 
+  "title"
+  "title-user"
+  "title-user"
+  "online-dot"
+  ;
+
+  gap: 10px;
+  padding: 10px;
+}
+
+.desktop{
+  display: none;
+}
+
+.mobile{
+  visibility: visible;
+  grid-area: online-dot;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.title{
+  grid-area: title;
+
+
+}
+.title-user{
+  grid-area: title-user;
+  justify-content: space-between;
+}
+
+.user-name div{
+  display: none;
+}
+
+.user-name img{
+  border-radius: 50%;
+}
+
+.summary-cards{
+  display:flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.current-balance{
+  width: 100%;
+}
+
+
+.table-parent {
+    overflow-x: auto;
+  }
+
+  .table-parent table {
+    width: max-content; 
+  }
+
+
+  .table-parent th:nth-child(1), 
+  .table-parent td:nth-child(1) {
+    min-width: 200px;
+  }
+
+  .table-parent th:nth-child(2), 
+  .table-parent td:nth-child(2) {
+     min-width: 130px;
+  }
+
+
+
+
+  .dashboard-widgets{
+  grid-template-columns: minmax(0,1fr);
+
+  grid-template-areas:
+    "notifications"
+    "last-o-table"
+    "bills"
+    "overview"
+    "vs"
+    "summary"
+    "payment";
+}
+
+
+}
+
+@media screen and (min-width: 768px) and (max-width: 1280px) {
+
+  .layout{
+
+  grid-template-columns: 65px 1fr;
+
+  grid-template-areas: 
+  "sidebar main";
+
+
+
+}
+
+.sidebar{
+  padding:10px;
+    scrollbar-width: none;
+
+}
+
+.sidebar .title-text,
+.sidebar .main-nav span,
+.sidebar .quick-actions h2,
+.sidebar .quick-actions-item span {
+  display: none;
+}
+
+.sidebar .title-icon{
+  width: 42px;
+  height: 42px;
+}
+
+
+.main-nav .main-nav-item{
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+}
+.quick-actions{
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.quick-actions-item{
+  padding: 0px;
+}
+
+.item, .wrapper{
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+
+ .dashboard-widgets{
+  grid-template-columns: repeat(2, minmax(0,1fr));
+
+  grid-template-areas:
+    "notifications vs"
+    "last-o-table last-o-table"
+    "bills summary"
+    "overview payment"
+}
+
 }

@@ -79,3 +79,75 @@
 .lh-40 {
   line-height: 40px;
 }
+
+
+@media screen and (max-width: 768px) {
+  .fs-36 {
+    font-size: 28px !important; 
+  }
+  
+  .lh-40 {
+    line-height: 36px !important;
+  }
+
+  .fs-30 {
+    font-size: 24px !important;
+  }
+
+  .lh-36 {
+    line-height: 32px !important;
+  }
+
+  .fs-24 {
+    font-size: 20px !important;
+  }
+  
+  .lh-32 {
+    line-height: 28px !important;
+  }
+
+  .fs-18 {
+    font-size: 16px !important;
+  }
+
+  .lh-28 {
+    line-height: 24px !important;
+  }
+
+}
+
+@media screen and (max-width: 1280px) {
+  .fs-36 {
+    font-size: 28px !important; 
+  }
+  
+  .lh-40 {
+    line-height: 36px !important;
+  }
+
+  .fs-30 {
+    font-size: 24px !important;
+  }
+
+  .lh-36 {
+    line-height: 32px !important;
+  }
+
+  .fs-24 {
+    font-size: 20px !important;
+  }
+  
+  .lh-32 {
+    line-height: 28px !important;
+  }
+
+  .fs-18 {
+    font-size: 16px !important;
+  }
+
+  .lh-28 {
+    line-height: 24px !important;
+  }
+
+}
+
